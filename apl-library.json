@@ -3,7 +3,7 @@
  "package": "blendmodes",
  "version": "1.0.0",
  "title": "مكتبة blendmodes للغة APL",
- "description": "مكتبة blendmodes للغة APL. كلمات عربية للغة APL تلف حزمة blendmodes.",
+ "description": "دمج صورتين بأنماط متعددة بأسماء عربية: الجمع، وتركيب الشفافية، والدمج العام.",
  "entry": "blendmodes_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
